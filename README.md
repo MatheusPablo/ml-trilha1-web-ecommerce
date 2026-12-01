@@ -13,7 +13,7 @@ O notebook foi salvo **já executado**: todas as saídas, tabelas e gráficos ap
 | Bárbara Luiza Oliveira da Silva | 855654 | Setup, extração e qualidade inicial dos dados |
 | Layza Nicolle Costa | 855207 | Qualidade dos dados, EDA, modelagem de regressão e documentação técnica |
 | Matheus Pablo Oliveira | 855289 | Modelagem de classificação, avaliação estatística e apresentação |
-| Vinicius Simas | (preencher) | Análise crítica dos resultados, validação e recomendações |
+| Vinicius Simas Lima | 852538 | Análise crítica dos resultados, validação e recomendações |
 
 ## Perguntas de negócio
 
