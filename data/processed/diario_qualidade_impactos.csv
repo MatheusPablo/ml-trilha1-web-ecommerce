@@ -1,0 +1,6 @@
+﻿Base,Problema,Decisão,Antes,Depois,Onde
+News,Alvo shares extremamente assimétrico,log1p no alvo (TransformedTargetRegressor),"RMSE Linear 17,209 / RF 11,874","RMSE Linear 11,738 / RF 11,725","6.4 (CV 5 folds, treino)"
+News,"Multicolinearidade (dias da semana, is_weekend, LDA, proporções de texto)",Remover 6 colunas redundantes no modelo linear interpretado,VIF máx. = 1.0e+15; maior |coef| = 117,VIF máx. = 9.8; maior |coef| = 0.147,"6.6 (CV 5 folds, treino)"
+Shoppers,"Classe positiva minoritária (15,6%)",Comparadas 3 estratégias no pipeline; adotado o ajuste de limiar por custo,"Logística sem tratamento (limiar 0,5): recall 0.549, PR-AUC 0.683","Logística com pesos (limiar 0,5): recall 0.795, PR-AUC 0.664","7.4 (CV 5 folds, treino)"
+Shoppers,Suspeita de vazamento em PageValues,"Mantida (métrica por página, disponível durante a sessão); dependência documentada",Random Forest com PageValues: PR-AUC 0.748,Sem PageValues: PR-AUC 0.380,"7.5 (CV 5 folds, treino)"
+Shoppers,"Limiar padrão 0,5 ignora o custo dos erros",Limiar 0.20 (mín. de 5FN + FP no treino),"Teste, limiar 0,5: recall 0.550, custo 920","Teste, limiar escolhido: recall 0.830, custo 598",7.7 e 7.9

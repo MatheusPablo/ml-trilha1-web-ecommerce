@@ -1,0 +1,19 @@
+﻿Coluna,Tipo,Significado,Unidade,Transformação aplicada
+Administrative,int64,Quantidade de páginas administrativas visitadas,Páginas,Sem alteração individual
+Administrative_Duration,float64,Tempo em páginas administrativas,Segundos,Sem alteração individual
+Informational,int64,Quantidade de páginas informativas visitadas,Páginas,Sem alteração individual
+Informational_Duration,float64,Tempo em páginas informativas,Segundos,Sem alteração individual
+ProductRelated,int64,Quantidade de páginas de produtos visitadas,Páginas,Sem alteração individual
+ProductRelated_Duration,float64,Tempo em páginas de produtos,Segundos,Sem alteração individual
+BounceRates,float64,Taxa de rejeição,Proporção,Sem alteração individual
+ExitRates,float64,Taxa de saída,Proporção,Sem alteração individual
+PageValues,float64,Valor médio associado às páginas visitadas,Unidade monetária não especificada,Sem alteração individual
+SpecialDay,float64,Proximidade de uma data comercial especial,Escala de 0 a 1,Sem alteração individual
+Month,str,Mês da visita,Categoria,Padronização de June para Jun
+OperatingSystems,int64,Sistema operacional do visitante,Código categórico,Sem alteração individual
+Browser,int64,Navegador utilizado,Código categórico,Sem alteração individual
+Region,int64,Região geográfica do visitante,Código categórico,Sem alteração individual
+TrafficType,int64,Origem do tráfego,Código categórico,Sem alteração individual
+VisitorType,str,Categoria do visitante,Categoria,Sem alteração individual
+Weekend,int64,Indica visita no fim de semana,Binário (0 ou 1),Conversão de booleano para inteiro
+Revenue,int64,Indica realização de compra (variável-alvo),Binário (0 ou 1),Conversão de booleano para inteiro
